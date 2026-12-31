@@ -105,7 +105,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const message = formData.get('message');
 
             // Create mailto link with form data
-            const subject = encodeURIComponent(`Soporte KidMathCam - ${name}`);
+            const subject = encodeURIComponent(`Soporte MathCam - ${name}`);
             const body = encodeURIComponent(`Nombre: ${name}\nEmail: ${email}\n\nMensaje:\n${message}`);
 
             window.location.href = `mailto:bedr10_capacitacion@hotmail.com?subject=${subject}&body=${body}`;
@@ -179,5 +179,5 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
-    console.log('KidMathCam Landing Page loaded successfully! 🚀');
+    console.log('MathCam Landing Page loaded successfully! 🚀');
 });
